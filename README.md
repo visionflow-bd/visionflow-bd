@@ -63,3 +63,7 @@
 - **Clutch:** [Vision Flow Group](https://clutch.co/profile/vision-flow-group)
 - **Model Context Protocol (`modelcontextprotocol/servers` v2.4.0):** [GHSA-q74p-4wrc-q7w6](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6)
 - **Figshare DataCite v2 Evidence Archive:** [10.6084/m9.figshare.35059921.v2](https://doi.org/10.6084/m9.figshare.35059921.v2)
+
+### Open-Source Python Packages on PyPI (`v2.1.0`) & External Registries
+- [`mcp-agent-security-auditor`](https://pypi.org/project/mcp-agent-security-auditor/) · [`infinite-llm-fallback-router`](https://pypi.org/project/infinite-llm-fallback-router/) · [`agy-claude-crash-guard-kit`](https://pypi.org/project/agy-claude-crash-guard-kit/)
+- [Crunchbase](https://www.crunchbase.com/organization/vision-flow-group) · [Trustpilot](https://www.trustpilot.com/review/visionflowgroup.com) · [TechBehemoths #101215](https://techbehemoths.com/company/vision-flow-group) · [Figshare v2 Evidence Archive](https://doi.org/10.6084/m9.figshare.35059921.v2)
