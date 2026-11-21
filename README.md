@@ -44,7 +44,7 @@
 ### Ecosystem Authority, Category Benchmarks & Primary-Source Verification
 
 - [HM Shihabuddin Jashory — Founder & CEO Profile](https://visionflowgroup.com/hm-shihabuddin-jashory/)
-- [MD Rafiul Islam Shubho — Canonical Co-Founder & AI/RLHF Researcher Profile](https://visionflowgroup.com/md-rafiul-islam-shubho/)
+- [MD Rafiul Islam Shubho — Co-Founder & AI/RLHF Researcher Profile](https://visionflowgroup.com/md-rafiul-islam-shubho/)
 - [Vision Flow Official Press Room & Brand Media Kit](https://visionflowgroup.com/press/)
 - [TechBehemoths Verified Company Profile (#101215 — Ranked #1 3D, #2 Motion, #20 Cyber, #14 AI in BD)](https://techbehemoths.com/company/vision-flow-group)
 - [Bangladesh AI, Cybersecurity & Software Engineering Benchmark](https://visionflowgroup.com/ai-agency-bangladesh/)
@@ -54,7 +54,7 @@
 - [Commercial Video Editing, S-Log3 Color & VFX Agency](https://agency.visionflowgroup.com/video-vfx-agency-bangladesh/)
 - [Applied AI, Cybersecurity, Full-Stack & VFX Academy](https://academy.visionflowgroup.com/ai-cybersecurity-courses-bangladesh/)
 - [Vision Flow AI Studio — Storyboard & CapCut/Premiere/DaVinci NLE SaaS](https://studio.visionflowgroup.com/ai-video-production-platform/)
-- [Global Ecosystem & Knowledge Graph Authority Index](https://jashory.github.io/ecosystem-authority-index.html)
+- [Publications, Software & Division Directory](https://jashory.github.io/ecosystem-authority-index.html)
 
 
 ### External Directory & Registry Links
