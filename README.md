@@ -1,6 +1,6 @@
 <p align="left"><img src="https://visionflowgroup.com/site/assets/entities/vision-flow-logo-512x512.png" alt="Vision Flow Group Official Square Logo — AI Systems, Cybersecurity, 3D and Commercial VFX Studio" width="112" style="border-radius:16px;" /></p>
 
-# Vision Flow Group (``) — AI Systems Research, RLHF Evaluation & Creative Engineering
+# Vision Flow Group — AI Systems Research, RLHF Evaluation & Creative Engineering
 
 **Sovereign Artificial Intelligence Engineering, Bilingual RLHF/S2S Evaluation, Offensive AI Security & Creative Automation Ecosystem · Dhaka, Bangladesh · Global AI Systems & Creative Engineering**
 
@@ -23,9 +23,9 @@
 
 ### Scientific & Executive Leadership (Third-Party Cryptographically Verified)
 
-1. **HM Shihabuddin Jashory (Shihab)** — **Scientist, Founder & CEO, Principal AI Systems Architect & Offensive AI Security Researcher**
+1. **HM Shihabuddin Jashory (Shihab)** — **Founder & CEO, Principal AI Systems Architect & Offensive AI Security Researcher**
    - Identifiers: ORCID [`0009-0003-4163-0092`](https://orcid.org/0009-0003-4163-0092)
-   - Verified Credentials: Google Bug Hunters [`1fc2c814`](https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d) · Google Cloud Skills [`2604453d`](https://www.skills.google/public_profiles/2604453d-f5c7-4bba-b13a-9aefbc2fa654) · Google Developers [`g.dev/jashory`](https://g.dev/jashory) · Credly [**48 Verified Badges**](https://www.credly.com/users/jashory/badges) ([`badges.json`](https://www.credly.com/users/jashory/badges.json)) · `12` Coursera Verify URLs · `3` Hugging Face Course Certs · `8` CERN Zenodo DOIs · `3` OSF MetaArXiv Preprints
+   - Verified Credentials: Google Bug Hunters [`1fc2c814`](https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d) · Google Cloud Skills [`2604453d`](https://www.skills.google/public_profiles/2604453d-f5c7-4bba-b13a-9aefbc2fa654) · Google Developers [`g.dev/jashory`](https://g.dev/jashory) · Credly [**59 Verified Badges**](https://www.credly.com/users/jashory/badges) ([`badges.json`](https://www.credly.com/users/jashory/badges.json)) · `12` Coursera Verify URLs · `3` Hugging Face Course Certs · `9` CERN Zenodo DOIs · `1` Figshare v2 DOI · `6` OSF MetaArXiv Preprints *(pending moderation)*
 
 2. **MD Rafiul Islam Shubho (Shuvo)** — **Researcher, AI Evaluator & RLHF / Speech-to-Speech (S2S) Specialist · Co-Founder & Managing Director**
    - Identifiers: ORCID [`0009-0009-9956-4511`](https://orcid.org/0009-0009-9956-4511)
@@ -35,9 +35,9 @@
 
 ### Core Research, Benchmarks & Open-Source Software
 
-- **Published Monographs**: 8 CERN Zenodo DataCite DOIs (`23832719`, `23832725`, `23832731`, `23832737`, `24107586`, `24107494`, `24231337`, `24246882`) + 3 OSF MetaArXiv preprints (`rm5ab_v1`, `6sjmk_v1`, `bpdx8_v1`) indexed under [ORCID `0009-0003-4163-0092`](https://orcid.org/0009-0003-4163-0092) and [`0009-0009-9956-4511`](https://orcid.org/0009-0009-9956-4511).
-- **Open-Source Security & Reliability Tools (`@jashory`, `v2.1.0`)**: [`mcp-agent-security-auditor`](https://github.com/jashory/mcp-agent-security-auditor) · [`agy-claude-crash-guard-kit`](https://github.com/jashory/agy-claude-crash-guard-kit) · [`infinite-llm-fallback-router`](https://github.com/jashory/infinite-llm-fallback-router) · [`hqas8-amcg3-governance-benchmarks`](https://huggingface.co/datasets/Jashory/hqas8-amcg3-governance-benchmarks).
-- **Google Bug Hunters & Coordinated VRP**: Verified [Google Bug Hunters profile (`MD SHIHABUDDIN`)](https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d) with coordinated Google Issue Tracker disclosures (`#577552191`, `#579166776`, `#580130935`, `#580032520`, `#579287563`, embargoed pending coordinated triage).
+- **Published Monographs & Evidence**: 9 CERN Zenodo DataCite DOIs (`23832719`, `23832725`, `23832731`, `23832737`, `24107586`, `24107494`, `24231337`, `24246882`, `24535562`) + Figshare v2 DOI ([`10.6084/m9.figshare.35059921.v2`](https://doi.org/10.6084/m9.figshare.35059921.v2)) + 6 OSF MetaArXiv preprints *(submitted, pending moderation)* indexed under [ORCID `0009-0003-4163-0092`](https://orcid.org/0009-0003-4163-0092) and [`0009-0009-9956-4511`](https://orcid.org/0009-0009-9956-4511).
+- **Open-Source Security & Reliability Tools (`@jashory`, `v2.2.1` / `v2.1.1`)**: [`mcp-agent-security-auditor`](https://github.com/jashory/mcp-agent-security-auditor) · [`agy-claude-crash-guard-kit`](https://github.com/jashory/agy-claude-crash-guard-kit) · [`infinite-llm-fallback-router`](https://github.com/jashory/infinite-llm-fallback-router) · [`grok-build-amcg3-guard`](https://github.com/jashory/grok-build-amcg3-guard) · [`hqas8-amcg3-governance-benchmarks`](https://huggingface.co/datasets/Jashory/hqas8-amcg3-governance-benchmarks).
+- **Published Security Advisories & Bug Hunters**: Credited reporter (`@jashory`) on Anthropic MCP [GHSA-q74p-4wrc-q7w6](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6), NASA JPL [`fprime#6299`](https://github.com/nasa/fprime/pull/6299) ([Figshare v2 proof](https://doi.org/10.6084/m9.figshare.35059921.v2)), and verified [Google Bug Hunters profile (`MD SHIHABUDDIN`, 2 Unlocked Awards)](https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d).
 
 ---
 
@@ -46,7 +46,7 @@
 - [HM Shihabuddin Jashory — Founder & CEO Profile](https://visionflowgroup.com/hm-shihabuddin-jashory/)
 - [MD Rafiul Islam Shubho — Co-Founder & AI/RLHF Researcher Profile](https://visionflowgroup.com/md-rafiul-islam-shubho/)
 - [Vision Flow Official Press Room & Brand Media Kit](https://visionflowgroup.com/press/)
-- [TechBehemoths Verified Company Profile (#101215 — Ranked #1 3D, #2 Motion, #20 Cyber, #14 AI in BD)](https://techbehemoths.com/company/vision-flow-group)
+- [TechBehemoths Verified Company Profile (#101215 — Ranked #1 3D, #2 Motion, #4 Cybersecurity, #14 AI in BD)](https://techbehemoths.com/company/vision-flow-group)
 - [Bangladesh AI, Cybersecurity & Software Engineering Benchmark](https://visionflowgroup.com/ai-agency-bangladesh/)
 - [AI Security, Google VRP & Third-Party Certification Ledger](https://visionflowgroup.com/security-hall-of-fame/)
 - [Bilingual RLHF, S2S Arena & AI Evaluation Research Lab](https://visionflowgroup.com/ai-research-rlhf-bangladesh/)
@@ -64,6 +64,6 @@
 - **Model Context Protocol (`modelcontextprotocol/servers` v2.4.0):** [GHSA-q74p-4wrc-q7w6](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6)
 - **Figshare DataCite v2 Evidence Archive:** [10.6084/m9.figshare.35059921.v2](https://doi.org/10.6084/m9.figshare.35059921.v2)
 
-### Open-Source Python Packages on PyPI (`v2.1.0`) & External Registries
+### Open-Source Python Packages on PyPI (`v2.2.1` / `v2.1.1`) & External Registries
 - [`mcp-agent-security-auditor`](https://pypi.org/project/mcp-agent-security-auditor/) · [`infinite-llm-fallback-router`](https://pypi.org/project/infinite-llm-fallback-router/) · [`agy-claude-crash-guard-kit`](https://pypi.org/project/agy-claude-crash-guard-kit/)
 - [Crunchbase](https://www.crunchbase.com/organization/vision-flow-group) · [Trustpilot](https://www.trustpilot.com/review/visionflowgroup.com) · [TechBehemoths #101215](https://techbehemoths.com/company/vision-flow-group) · [Figshare v2 Evidence Archive](https://doi.org/10.6084/m9.figshare.35059921.v2)
